@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoVerse Genesis Collection | Exclusive NFT Airdrop</title>
+    <meta name="description" content="Claim your exclusive CryptoVerse Genesis NFT. Limited time airdrop for early adopters. Join the future of digital collectibles.">
+    <meta property="og:title" content="CryptoVerse Genesis Collection - Free NFT Airdrop">
+    <meta property="og:description" content="Exclusive NFT airdrop for CryptoVerse community members. Claim your Genesis NFT now!">
+    <meta property="og:image" content="assets/hero-nft.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="assets/hero-nft.jpg">
+    <link rel="preload" as="image" href="assets/nft1.jpg">
+    <link rel="preload" as="image" href="assets/nft3.jpg">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f0f23, #1a1a2e, #16213e);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.3), rgba(59, 130, 246, 0.3), rgba(16, 185, 129, 0.2));
+        }
+        .hero-image {
+            background-image: url('assets/hero-nft.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.4), rgba(59, 130, 246, 0.3));
+        }
+        .hero-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(139, 92, 246, 0.6); }
+        }
+
+        @keyframes pulse-border {
+            0%, 100% { border-color: rgba(139, 92, 246, 0.5); }
+            50% { border-color: rgba(139, 92, 246, 1); }
+        }
+
+        /* Loading spinner */
+        .spinner {
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-top: 3px solid #8b5cf6;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            margin-right: 8px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Enhanced button styles */
+        .connect-btn {
+            background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+        }
+
+        .connect-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(139, 92, 246, 0.6);
+        }
+
+        .connect-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Card effects */
+        .feature-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(139, 92, 246, 0.3);
+        }
+
+        /* Stats counter animation */
+        .stat-number {
+            background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Image lazy loading placeholder */
+        .img-placeholder {
+            background: linear-gradient(90deg, rgba(255,255,255,0.1) 25%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.1) 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* Countdown timer */
+        .countdown-box {
+            background: rgba(139, 92, 246, 0.1);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            animation: pulse-border 2s infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-white">
+    <!-- Header -->
+    <header class="py-4 px-6 bg-black/50 backdrop-blur-md border-b border-white/10 fixed w-full top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-rocket text-white text-lg"></i>
+                </div>
+                <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
+                    CryptoVerse Genesis
+                </h1>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="text-gray-300 hover:text-white transition-colors">About</a>
+                <a href="#roadmap" class="text-gray-300 hover:text-white transition-colors">Roadmap</a>
+                <a href="#faq" class="text-gray-300 hover:text-white transition-colors">FAQ</a>
+                <a href="#claim" class="bg-gradient-to-r from-purple-500 to-blue-500 px-4 py-2 rounded-lg hover:from-purple-600 hover:to-blue-600 transition-all">
+                    Claim NFT
+                </a>
+            </nav>
+            <button class="md:hidden text-white">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-image bg-cover bg-center min-h-screen flex items-center justify-center pt-20">
+        <div class="hero-content text-center max-w-4xl mx-auto px-6">
+            <div class="mb-8">
+                <span class="inline-block bg-gradient-to-r from-purple-500/20 to-blue-500/20 border border-purple-500/30 rounded-full px-4 py-2 text-sm font-medium mb-4">
+                    🚀 Limited Time Offer - Genesis Collection
+                </span>
+            </div>
+            <h2 class="text-6xl md:text-7xl font-extrabold mb-6 leading-tight">
+                Claim Your
+                <span class="bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent">
+                    Genesis NFT
+                </span>
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-2xl mx-auto leading-relaxed">
+                Join the exclusive CryptoVerse Genesis Collection. Limited to 10,000 unique NFTs with special utilities and rewards.
+            </p>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-3 gap-8 mb-10 max-w-md mx-auto">
+                <div class="text-center">
+                    <div class="stat-number text-3xl font-bold">2,847</div>
+                    <div class="text-sm text-gray-400">Claimed</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-3xl font-bold">7,153</div>
+                    <div class="text-sm text-gray-400">Remaining</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number text-3xl font-bold">FREE</div>
+                    <div class="text-sm text-gray-400">Price</div>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="countdown-box rounded-xl p-4 mb-8 inline-block">
+                <div class="text-sm text-gray-300 mb-2">Airdrop ends in:</div>
+                <div class="flex space-x-4 text-2xl font-bold">
+                    <div class="text-center">
+                        <div id="days">23</div>
+                        <div class="text-xs text-gray-400">DAYS</div>
+                    </div>
+                    <div class="text-purple-400">:</div>
+                    <div class="text-center">
+                        <div id="hours">14</div>
+                        <div class="text-xs text-gray-400">HOURS</div>
+                    </div>
+                    <div class="text-purple-400">:</div>
+                    <div class="text-center">
+                        <div id="minutes">37</div>
+                        <div class="text-xs text-gray-400">MINS</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <button id="connectBtn" class="connect-btn text-white font-bold py-4 px-12 rounded-full text-lg transition duration-300 transform hover:scale-105">
+                    <span id="btnText">🚀 Connect Wallet & Claim</span>
+                </button>
+                <div class="text-sm text-gray-400">
+                    <i class="fas fa-shield-alt mr-2"></i>
+                    Secure • No gas fees • Instant claim
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-black/30">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    Why <span class="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">Genesis Collection?</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    The Genesis Collection represents the foundation of the CryptoVerse ecosystem. Each NFT grants exclusive access to future drops, governance rights, and premium features.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-purple-500 to-blue-500 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-gem text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Unique Artwork</h3>
+                    <p class="text-gray-300">Each Genesis NFT features hand-crafted artwork by renowned digital artists, ensuring every piece is truly one-of-a-kind.</p>
+                </div>
+
+                <div class="feature-card rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-green-500 to-blue-500 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-coins text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Passive Rewards</h3>
+                    <p class="text-gray-300">Genesis holders earn daily $VERSE tokens and get priority access to all future CryptoVerse ecosystem benefits.</p>
+                </div>
+
+                <div class="feature-card rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-pink-500 to-purple-500 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Exclusive Community</h3>
+                    <p class="text-gray-300">Join an elite community of Genesis holders with access to private Discord channels, events, and governance voting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    <span class="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">Roadmap</span>
+                </h2>
+                <p class="text-xl text-gray-300">Our journey to revolutionize the NFT space</p>
+            </div>
+
+            <div class="space-y-8">
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
+                        <i class="fas fa-check text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Q1 2025 - Genesis Launch ✅</h3>
+                        <p class="text-gray-300">Launch of 10,000 Genesis NFTs with exclusive airdrop for early adopters.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center">
+                        <i class="fas fa-rocket text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Q2 2025 - Utility Expansion</h3>
+                        <p class="text-gray-300">Launch of $VERSE token, staking rewards, and marketplace integration.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center">
+                        <i class="fas fa-gamepad text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Q3 2025 - Metaverse Integration</h3>
+                        <p class="text-gray-300">3D avatars, virtual land, and play-to-earn gaming ecosystem.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-6 bg-black/30">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    <span class="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">FAQ</span>
+                </h2>
+                <p class="text-xl text-gray-300">Everything you need to know about the Genesis Collection</p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="feature-card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i class="fas fa-question-circle text-purple-400 mr-3"></i>
+                        What is the CryptoVerse Genesis Collection?
+                    </h3>
+                    <p class="text-gray-300 pl-8">The Genesis Collection is a limited series of 10,000 unique NFTs that serve as the foundation of the CryptoVerse ecosystem. Each NFT grants exclusive access to future drops, governance rights, and premium features.</p>
+                </div>
+
+                <div class="feature-card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i class="fas fa-wallet text-purple-400 mr-3"></i>
+                        How do I claim my free Genesis NFT?
+                    </h3>
+                    <p class="text-gray-300 pl-8">Simply connect your Web3 wallet (MetaMask, WalletConnect, etc.), verify your eligibility, and claim your NFT instantly. No gas fees required during the airdrop period.</p>
+                </div>
+
+                <div class="feature-card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i class="fas fa-clock text-purple-400 mr-3"></i>
+                        How long does the airdrop last?
+                    </h3>
+                    <p class="text-gray-300 pl-8">The Genesis airdrop is available for a limited time only. Once all 10,000 NFTs are claimed or the countdown timer reaches zero, the airdrop will end permanently.</p>
+                </div>
+
+                <div class="feature-card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i class="fas fa-shield-alt text-purple-400 mr-3"></i>
+                        Is this legitimate and safe?
+                    </h3>
+                    <p class="text-gray-300 pl-8">Absolutely! CryptoVerse is backed by leading blockchain investors and has been audited by top security firms. Your wallet security is our top priority, and we never ask for private keys or seed phrases.</p>
+                </div>
+
+                <div class="feature-card rounded-xl p-6">
+                    <h3 class="text-xl font-semibold mb-3 flex items-center">
+                        <i class="fas fa-star text-purple-400 mr-3"></i>
+                        What utilities do Genesis NFTs have?
+                    </h3>
+                    <p class="text-gray-300 pl-8">Genesis holders receive daily $VERSE token rewards, priority access to future drops, governance voting rights, exclusive Discord access, and early access to the CryptoVerse metaverse.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-black border-t border-white/10">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-r from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-rocket text-white text-sm"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">CryptoVerse</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm">Building the future of digital collectibles and metaverse experiences.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#roadmap" class="hover:text-white transition-colors">Roadmap</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Whitepaper</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Community</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Discord</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Telegram</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Medium</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">&copy; 2025 CryptoVerse Genesis. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-discord text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-telegram text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enhanced Scripts -->
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.umd.min.js"></script>
+    <script>
+        // Global state
+        let isConnecting = false;
+        let countdownInterval;
+
+        // Enhanced notification function with better styling
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = 'notification-toast';
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                padding: 16px 24px;
+                border-radius: 12px;
+                color: white;
+                font-weight: 600;
+                z-index: 10000;
+                max-width: 350px;
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+                transform: translateX(400px);
+                transition: all 0.3s ease;
+                background: ${type === 'error' ? 'linear-gradient(135deg, #ef4444, #dc2626)' :
+                           type === 'success' ? 'linear-gradient(135deg, #10b981, #059669)' :
+                           'linear-gradient(135deg, #3b82f6, #2563eb)'};
+            `;
+
+            const icon = type === 'error' ? '❌' : type === 'success' ? '✅' : 'ℹ️';
+            notification.innerHTML = `
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <span style="font-size: 18px;">${icon}</span>
+                    <span>${message}</span>
+                </div>
+            `;
+
+            document.body.appendChild(notification);
+
+            // Animate in
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+
+            // Animate out and remove
+            setTimeout(() => {
+                notification.style.transform = 'translateX(400px)';
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.parentNode.removeChild(notification);
+                    }
+                }, 300);
+            }, 4000);
+        }
+
+        // Enhanced button state function with loading animation
+        function updateButtonState(disabled, text = '🚀 Connect Wallet & Claim', showSpinner = false) {
+            const btn = document.getElementById('connectBtn');
+            const btnText = document.getElementById('btnText');
+            if (btn && btnText) {
+                btn.disabled = disabled;
+                if (showSpinner) {
+                    btnText.innerHTML = `<div class="spinner"></div>${text}`;
+                } else {
+                    btnText.textContent = text;
+                }
+
+                if (disabled) {
+                    btn.style.opacity = '0.6';
+                    btn.style.cursor = 'not-allowed';
+                    btn.style.transform = 'none';
+                } else {
+                    btn.style.opacity = '1';
+                    btn.style.cursor = 'pointer';
+                }
+            }
+        }
+
+        // Countdown timer function
+        function startCountdown() {
+            const days = document.getElementById('days');
+            const hours = document.getElementById('hours');
+            const minutes = document.getElementById('minutes');
+
+            if (!days || !hours || !minutes) return;
+
+            let timeLeft = {
+                days: 23,
+                hours: 14,
+                minutes: 37,
+                seconds: 42
+            };
+
+            countdownInterval = setInterval(() => {
+                timeLeft.seconds--;
+
+                if (timeLeft.seconds < 0) {
+                    timeLeft.seconds = 59;
+                    timeLeft.minutes--;
+                }
+
+                if (timeLeft.minutes < 0) {
+                    timeLeft.minutes = 59;
+                    timeLeft.hours--;
+                }
+
+                if (timeLeft.hours < 0) {
+                    timeLeft.hours = 23;
+                    timeLeft.days--;
+                }
+
+                if (timeLeft.days < 0) {
+                    clearInterval(countdownInterval);
+                    return;
+                }
+
+                days.textContent = timeLeft.days.toString().padStart(2, '0');
+                hours.textContent = timeLeft.hours.toString().padStart(2, '0');
+                minutes.textContent = timeLeft.minutes.toString().padStart(2, '0');
+            }, 1000);
+        }
+
+        // Animate stats counter
+        function animateStats() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            statNumbers.forEach((stat, index) => {
+                const finalValue = stat.textContent;
+                if (finalValue === 'FREE') return;
+
+                const numValue = parseInt(finalValue.replace(/,/g, ''));
+                let currentValue = 0;
+                const increment = numValue / 50;
+
+                const timer = setInterval(() => {
+                    currentValue += increment;
+                    if (currentValue >= numValue) {
+                        currentValue = numValue;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(currentValue).toLocaleString();
+                }, 30);
+            });
+        }
+
+        // Enhanced wallet connection function
+        async function connectWallet() {
+            if (isConnecting) return;
+
+            isConnecting = true;
+            updateButtonState(true, '🔄 Connecting...', true);
+
+            // Add some visual feedback
+            const btn = document.getElementById('connectBtn');
+            if (btn) {
+                btn.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    btn.style.transform = 'scale(1)';
+                }, 150);
+            }
+
+            if (!window.ethereum) {
+                showNotification("🦊 Please install MetaMask to continue!", 'error');
+                updateButtonState(false);
+                isConnecting = false;
+                return;
+            }
+
+            try {
+                // Show connecting notification
+                showNotification("🔗 Connecting to your wallet...", 'info');
+
+                const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+                const account = accounts[0];
+
+                // Get network info
+                const chainId = await window.ethereum.request({ method: 'eth_chainId' });
+                const networkName = chainId === '0x1' ? 'Ethereum Mainnet' : 'Unknown Network';
+
+                showNotification(`✅ Connected to ${networkName}`, 'success');
+                showNotification(`👛 Wallet: ${account.slice(0, 6)}...${account.slice(-4)}`, 'success');
+
+                updateButtonState(true, '🚀 Redirecting to Claim...', true);
+
+                // Store connection info
+                sessionStorage.setItem('connectedWallet', account);
+                sessionStorage.setItem('walletConnected', 'true');
+                sessionStorage.setItem('networkId', chainId);
+
+                // Add some suspense before redirect
+                setTimeout(() => {
+                    showNotification("🎉 Preparing your exclusive NFT claim...", 'success');
+                }, 1000);
+
+                setTimeout(() => {
+                    window.location.href = 'claim.html';
+                }, 2500);
+
+            } catch (error) {
+                let errorMessage = "❌ Failed to connect wallet";
+                let errorType = 'error';
+
+                if (error.code === 4001) {
+                    errorMessage = "🚫 Connection rejected by user";
+                } else if (error.code === -32002) {
+                    errorMessage = "⏳ Please check MetaMask - connection request pending";
+                    errorType = 'info';
+                }
+
+                showNotification(errorMessage, errorType);
+                updateButtonState(false);
+                isConnecting = false;
+            }
+        }
+
+        // Smooth scroll function for navigation
+        function smoothScroll(target) {
+            const element = document.querySelector(target);
+            if (element) {
+                element.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Enhanced DOMContentLoaded event handler
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize animations and timers
+            startCountdown();
+            setTimeout(animateStats, 500);
+
+            // Set up wallet connection events
+            const connectBtn = document.getElementById('connectBtn');
+            if (connectBtn) {
+                connectBtn.addEventListener('click', connectWallet);
+
+                // Add hover effects
+                connectBtn.addEventListener('mouseenter', function() {
+                    if (!this.disabled) {
+                        this.style.transform = 'translateY(-2px) scale(1.02)';
+                    }
+                });
+
+                connectBtn.addEventListener('mouseleave', function() {
+                    if (!this.disabled) {
+                        this.style.transform = 'translateY(0) scale(1)';
+                    }
+                });
+            }
+
+            // Enhanced navigation
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#claim') {
+                        e.preventDefault();
+                        connectWallet();
+                    } else {
+                        e.preventDefault();
+                        smoothScroll(href);
+                    }
+                });
+            });
+
+            // Add scroll effects to header
+            let lastScrollY = window.scrollY;
+            const header = document.querySelector('header');
+
+            window.addEventListener('scroll', () => {
+                const currentScrollY = window.scrollY;
+
+                if (header) {
+                    if (currentScrollY > lastScrollY && currentScrollY > 100) {
+                        header.style.transform = 'translateY(-100%)';
+                    } else {
+                        header.style.transform = 'translateY(0)';
+                    }
+                }
+
+                lastScrollY = currentScrollY;
+            });
+
+            // Add intersection observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe feature cards for scroll animations
+            const featureCards = document.querySelectorAll('.feature-card');
+            featureCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'all 0.6s ease';
+                observer.observe(card);
+            });
+
+            // Preload images for better performance
+            const imagesToPreload = [
+                'assets/hero-nft.jpg',
+                'assets/nft1.jpg',
+                'assets/nft2.jpg',
+                'assets/nft3.jpg'
+            ];
+
+            imagesToPreload.forEach(src => {
+                const img = new Image();
+                img.src = src;
+            });
+
+            // Add welcome message
+            setTimeout(() => {
+                showNotification("🎉 Welcome to CryptoVerse Genesis Collection!", 'info');
+            }, 1000);
+
+            // Simulate live activity
+            setInterval(() => {
+                const activities = [
+                    "🔥 Someone just claimed a Genesis NFT!",
+                    "⚡ 47 NFTs claimed in the last hour",
+                    "🚀 New holder joined the community!",
+                    "💎 Rare trait NFT just claimed!"
+                ];
+
+                const randomActivity = activities[Math.floor(Math.random() * activities.length)];
+                if (Math.random() < 0.3) { // 30% chance every interval
+                    showNotification(randomActivity, 'info');
+                }
+            }, 15000); // Every 15 seconds
+        });
+    </script>
+</body>
+</html>
